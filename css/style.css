@@ -1,14 +1,14 @@
-.iframe-wrapper{
-  background-color:rgb(255, 250, 227);
-  background-position-x:0%;
-  background-position-y:0%;
-  background-attachment:scroll;
-  background-size:auto;
-  background-origin:padding-box;
-  background-clip:border-box;
+.iframe-wrapper {
+    background-color: #6E1F27;
+    background-position-x: 0%;
+    background-position-y: 0%;
+    background-attachment: scroll;
+    background-size: auto;
+    background-origin: padding-box;
+    background-clip: border-box;
 }
-html{
-  background-color:rgb(255, 250, 227);
+html {
+    background-color: #6E1F27;
 }
 body{
   background-color:rgb(255, 250, 227);
@@ -20,6 +20,13 @@ a{
 a:hover{
   color:rgb(41, 38, 38);
 }
+ul {
+    list-style-position: outside;
+    padding-left: 1.5em;
+    text-align: left;
+    justify-content: space-around;
+}
+
 .nav-link{
   color:rgb(0, 0, 0) !important;
   background-color:white;
@@ -56,6 +63,7 @@ a:hover{
   background-origin:padding-box;
   background-clip:border-box;
 }
+
 .img-thumbnail{
   height:200px;
   width:auto;
@@ -84,12 +92,13 @@ a:hover{
   background-color:rgba(0, 0, 0, 0) !important;
   background-position-x:0% !important;
   background-position-y:0% !important;
-  background-repeat:repeat !important;
+  background-repeat:no-repeat !important;
   background-attachment:scroll !important;
-  background-size:auto !important;
+  /* background-size:auto !important; */
+  background-size: cover !important;
   background-origin:padding-box !important;
   background-clip:border-box !important;
-  background-image:url("../media/zines.jpg");
+  background-image:url("../media/zines.jpg") !important;
 }
 .parallax-content{
   height:200px;

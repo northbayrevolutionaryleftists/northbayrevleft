@@ -1,0 +1,255 @@
+  .wrap {
+    flex: 1;
+    max-width: 70%;
+    margin: 0 auto;
+    padding: 24px 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+.eyebrow { /* header thing below the navbar. for titling pages or giving context to a below list etc. used on the cadre page */
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background: var(--cream-base);
+    border-style: solid;
+    border-color: var(--blue);
+    border-width: 1rem 2rem;
+}
+
+    .eyebrow h1 {
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        margin: 0 0 5px;
+    }
+
+    .eyebrow p {
+        font-size: 1rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+    }
+
+  .eyebrow--rust { color: var(--rust); }
+  .eyebrow--pine {     
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background: var(--cream-base);
+    border-style: solid;
+    border-color: var(--pine);
+    border-width: 1rem 2rem;}
+
+  .panel--charcoal {
+    background: var(--charcoal);
+    padding: 32px 40px;
+    justify-content: space-between;
+    align-items: center;
+  }
+ 
+/* inset panel sitting inside a field */
+.panel {  /* pine bordered panel (see cadres page), border color can be altered by adding style="background: var(--[insert color here]);" */
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-self: stretch;
+    width: calc(100% - 2rem);
+    text-align: center;
+    background: var(--cream-base);
+    border-style: solid;
+    border-color: var(--pine);
+    border-radius: 12px;
+    border-width: 1rem 2rem;
+}
+
+    @media (min-width: 48em) {
+        .panel {
+            width: 75vw;
+        }
+    }
+
+    @media (min-width: 80em) {
+        .panel {
+            width: 50vw;
+        }
+    }
+
+    .panel h1 {
+        font-size: 34px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        margin: 18px 0 28px;
+    }
+
+    .panel p {
+        font-size: 1.3rem;
+        margin: 0 18px 18px 18px;
+        line-height: 1.4;
+    }
+
+    .panel li {
+        font-size: 1.3rem;
+        letter-spacing: 0.02em;
+        line-height: 125%;
+    }
+ 
+  /* header / nav inside the hero panel */
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 36px;
+    font-size: 14px;
+  }
+
+/* FOOTER AT BOTTOM OF PAGES */
+ .footer{
+  --card-head:#F29E07;     /* header strip */
+  --card-body:#fff;        /* link list background */
+  --card-ink:#1C1810;
+ 
+  display:block;
+  position:static;
+  flex:none;
+  background:var(--rust,#963C24);
+  color:var(--base,#FFFAE3);
+  padding:clamp(1.5rem,4vw,3rem) clamp(1rem,4vw,2.5rem);
+}
+ 
+/* the row: centred, wraps when it runs out of room */
+.footer__inner{
+  width:100%;
+  max-width:75rem;
+  margin:0 auto;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;      /* a lone card on the last row stays centred */
+  align-items:flex-start;
+  gap:1.5rem;
+}
+ 
+/* ---- social block ---- */
+.footer__social{flex:0 1 12rem;text-align:center}
+.footer__title{
+  margin:0 0 1rem;
+  font-size:clamp(1.75rem,4vw,2.25rem);
+  font-weight:300;
+  line-height:1.1;
+}
+.footer__icons{display:flex;justify-content:center;gap:.75rem;margin:0;padding:0;list-style:none}
+.footer__icons a{display:block;color:inherit;border-radius:.75rem}
+.footer__icons svg{
+  display:block;width:3rem;height:3rem;
+  fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;
+}
+ 
+/* ---- link cards ---- */
+.footer .footer__col{
+  padding:0;margin:0;           /* undo any site-wide `section{padding:...}` */
+  flex:1 1 15rem;              /* ideal 15rem; grows to the cap, shrinks on phones */
+  max-width:17rem;
+  min-width:0;                 /* lets long words shrink instead of overflowing */
+  background:var(--card-body);
+  color:var(--card-ink);
+}
+.footer__head{
+  margin:0;
+  padding:.75rem 1rem;
+  background:var(--card-head);
+  border-bottom:1px solid rgb(0 0 0 / .15);
+  font-size:.95rem;
+  font-weight:700;
+  letter-spacing:.02em;
+  text-align:left;             /* undo any site-wide {text-align:center} */
+  text-transform:uppercase;    /* write "About us" in HTML; screen readers read it normally */
+}
+.footer__list,.footer__list li{margin:0;padding:0;list-style:none}
+.footer__list a{display:block;padding:.6rem 1rem;color:inherit;text-decoration:none}
+.footer__list a:hover{background:var(--card-head);text-decoration:underline}
+ 
+/* keyboard focus, visible on both the rust and the white cards */
+.footer a:focus-visible{outline:3px solid currentColor;outline-offset:-3px}
+.footer__icons a:focus-visible{outline-offset:3px}
+ 
+  .nav__brand { font-weight: 600; }
+  .nav__links { display: flex; gap: 20px; }
+ 
+  h1 {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 0 0 16px;
+  }
+ 
+  h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0 0 12px;
+  }
+ 
+  p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0 0 24px;
+  }
+ 
+  .panel--card p { font-size: 15px; margin-bottom: 20px; }
+
+  .btn {
+    background: var(--bloodred-bg);
+    color: var(--bloodred-fg);
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+ 
+  .btn:hover { opacity: 0.9; }
+ 
+  .tags { display: flex; gap: 10px; }
+ 
+  .tag {
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+ 
+  .tag--ochre { background: var(--ochre); color: var(--ochre-text); }
+  .tag--rust  { background: var(--rust);  color: var(--rust-text); }
+ 
+  .footer__note { font-size: 13px; color: var(--charcoal-text); }
+  .footer__meta { font-size: 13px; color: var(--charcoal-muted); }
+
+@media (max-width: 700px) {
+    .nav2 {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav__cta {
+        position: static;
+        transform: none;
+        order: -1;
+        align-self: flex-end;
+    }
+
+    .nav__links {
+        gap: 24px;
+        font-size: 16px;
+    }
+    .footer__social{flex-basis:100%}
+}
