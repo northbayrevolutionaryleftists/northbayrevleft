@@ -1,96 +1,91 @@
 <!DOCTYPE html>
 
-<!-- TODO: lock footer to bottom of page - consider viewport on mobile. add contrast behind body text? -->
+<!-- TODO: none -->
 
-<style>
-  .wrap {                   /* fit to screen in proportion */
-    max-width: 70%;
-    margin: 0 auto;
-    padding: 24px 20px 60px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-  .bodytext-border {          /* for the rounded square background around body text */
-  background: var(--cream-base);
-  border-radius: 7px;
-  padding: 25px;
-  margin: 0 2%;               /* first value = top/btm padding, second = left/right */
-  text-align: left;
-  }
-</style>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NBRL - Error</title>
+    <meta name="title" content="NBRL - Error">
+    <meta name="description" content="Building Community Collectively">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.0.2/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/font-awesome-line-awesome/css/all.min.css" />
 
-    <html lang="en">
-    <head>
-      
-        <meta charset="UTF-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>NBRL - Who Are We?</title>
-        <meta name="title" content="NBRL - Who Are We?">
-        <meta name="description" content="Building Community Collectively">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.0.2/css/bootstrap.min.css" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/font-awesome-line-awesome/css/all.min.css" />
-        
-        <link rel="stylesheet" href="css/global.css" />
-        <link rel="stylesheet" href="css/style.css" />
-        <link rel="stylesheet" href="css/who.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/who.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+</head>
     <body style="background: var(--bloodred-bg);">
-        <nav class="navbar navbar-expand-lg"><div class="container"><a href="index.html" id="i8rw"><img src="assets/logo.png" id="i2mivb" class="square"/></a><div id="navbarSupportedContent-2" class="collapse navbar-collapse"><ul class="navbar-nav mx-auto mb-2 mb-lg-0"><li class="nav-item"><a aria-current="page" href="index.html" title="Home" class="nav-link">Home</a></li><li class="nav-item"><a href="#" title="Who We Are" class="nav-link active">Who</a></li>
-        <li class="nav-item"><a href="what.html" title="What We Do" class="nav-link">What</a></li>
-        <li class="nav-item"><a href="gardening.html" title="Gardening" class="nav-link">Gardening</a></li>
-        <li class="nav-item"><a href="mutual-aid.html" title="Mutual Aid" class="nav-link">Mutual Aid</a></li>
-        <li class="nav-item"><a href="zines.html" title="Zines" class="nav-link">Zines</a></li></ul>
-        <div class="d-flex"><a href="schedule.html" id="izpqh" title="Schedule"><button class="btn btn-primary shadow">Schedule</button></a></div></div></div></nav>
-  <!--<h2 class="hero-title display-2 text-uppercase mt-5" style="text-align: center">Who are we?</h2>
-  <hr style="width:84%; text-align: center; height:1px; border-top: double #000000;">
-  <section class="wrap" style="background:var(--cream-base); padding: 2% 2%; border-radius:12px;">    body text of page -->
-  
-    <div class="wrap">
- 
-    <!-- Hero: pine ground, cream panel -->
-    <section class="field field--pine">
-      <div class="panel panel--base">
-        <h1>Meeting notes</h1>
-        <h2>1 October 2026</h2>
-        <p>
-                  - Update website. Website to serve as a central point of communications between collab (coalition?) groups and the public. Possible bulletin sort of thing on the website for inter-group + public communication: group A will post hey i need help with tables for event X, group B says okay i have Y amount etc.
-            <br />- Guerilla gardens to be established across contacts of new people + others who i didnt write down so thats up to our buddhist witch to communicate to others sorry
-            <br />- Counter-protesting pro-life demonstration downtown. see signal for info.
-            <br />- Research tiny homes for unhoused during wintertime + broader search for wintertime mutual aid stuff
-            <br />- tbh cant remember everything else so buddhist witch fill in the gaps pls and thx ok bye guys
-        </p>
-		<h2>6 October 2026</h2>
-        <p>
-                  - DEADLINE FOR REORGANIZATION: START OF 2027. NBRL to be reorganized into action-based cadres (i.e. fair cadre, mutual aid cadre, book cadre, etc). These cadres dissolve by default upon the completion of their action, though this is not strictly necessary and is maintained case-by-case as needed.
-            <br />- Cadres meet at least once a month at a General Assembly, wherein updates on cadres' action items are communicated, debriefs on dissolved cadres' experiences, general objectives (of the network/group) are arrived at through consensus, and possible discussions of theory (?)
-            <br />- Website serves as aggregator of network info: newcomers can find onboarding through cadres' meeting times being posted, and those already intiated can find action item updates and meeting notes divided into per-cadre hyperlinks. All meeting notes, including from general assemblies, are wiped every second general assembly (i.e. every two months, or whatever we find works).
-            <br />- This network is not limited to NBRL and will be open to all groups. The network is an infrastructure for organizing. Vetting for access will be self-performed by signing onto our Foundational Principles document (this isn't final and we are exploring the booklet as a collaborative document).
-            <br />- Next meeting: update the document on the Mailbox account with suggestions for cadres. Conduct a conversation on a possible name change to reflect reorganization and intent to fight colonial administration (recommended by Kurt: Network of Socialist Revolutionaries, NSR; or whatever we like). Discussion of communication/blog vis a vis the website.
-        </p>
-      </div>
-    </section>
-  
-  <!--  <div id="iixaj" class="bodytext-border" >We are a collective organizing for new conditions of life by building solidarity across peoples dispossessed by capitalism. Formed through shared commitment to radical liberation, we have grown through public outreach and collaboration with local grassroots organizations to build the autonomy of our community from its oppressive conditions.<br/><br/>We have fought for this by hosting events for tenants to understand their rights with the objective of forming a tenant&#039;s union, by public-facing action and involvement in the 2025 2-Spirit &amp; Trans Community March&#039;s community fair, and by solidarity with striking workers, students fighting for educational funding, and Palestinian liberation. We struggle, we learn, and we decide collectively.</div></section>
-  -->
-  <section id="footer-2"><div class="container py-4"><div class="row"><div class="col-md-4"><p class="hero-subtitle display-6">Follow Us!
-		</p>
-		<a href="https://www.instagram.com/northbayrevleft" id="iidzc" title="Instagram" target="_blank"><!--?xml version="1.0" encoding="UTF-8"?--><svg width="64px" height="64px" stroke-width="1.5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" color="#000000" id="i1cam" class="square link-social"><path d="M12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16Z" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-		  </path><path d="M3 16V8C3 5.23858 5.23858 3 8 3H16C18.7614 3 21 5.23858 21 8V16C21 18.7614 18.7614 21 16 21H8C5.23858 21 3 18.7614 3 16Z" stroke="#000000" stroke-width="1.5">
-		  </path><path d="M17.5 6.51L17.51 6.49889" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-		  </path></svg></a><a href="#" id="idocl" title="Facebook" target="_blank"><!--?xml version="1.0" encoding="UTF-8"?--><svg width="64px" height="64px" stroke-width="1.5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" color="#000000" id="iuvky" class="square link-social"><path d="M21 8V16C21 18.7614 18.7614 21 16 21H8C5.23858 21 3 18.7614 3 16V8C3 5.23858 5.23858 3 8 3H16C18.7614 3 21 5.23858 21 8Z" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-		  </path><path d="M11 21C11 18 11 15 11 12C11 9.8125 11.5 8 15 8" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-		  </path><path d="M9 13H11H15" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-		  </path></svg></a></div><div class="col-md-8"><div class="row"><div class="col-md-4"><ul class="list-group list-group-flush"><li class="list-group-item text-uppercase"><b id="i1f78e">ABOUT US
-				</b></li><a href="who.html" title="Who" id="ix8o4j" class="nav-link footer-link">Who Are We?</a><a href="what.html" title="What" class="nav-link footer-link">What Do We Do?</a><a href="schedule.html" title="Schedule" class="nav-link footer-link">Schedule</a></ul></div><div class="col-md-4"><ul class="list-group list-group-flush"><li class="list-group-item text-uppercase"><b id="ih4ptl">GET INVOLVED
-				</b></li><a href="gardening.html" title="Gardening" class="nav-link footer-link">Gardening</a><a href="mutual-aid.html" title="Mutual Aid" class="nav-link footer-link">Mutual Aid</a><a href="action.html" title="Action" class="nav-link footer-link">Direct Action</a></ul></div><div class="col-md-4"><ul class="list-group list-group-flush"><li class="list-group-item text-uppercase"><b id="ifw75a">Resources
-				</b></li><a href="zines.html" title="Zines" class="nav-link footer-link">Zine Locations</a><a href="projects.html" title="Projects" class="nav-link footer-link">Project Directory</a><a href="external-resources.html" title="External Resources" class="nav-link footer-link">External Resources</a></ul></div></div></div></div></div></section>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.0.2/js/bootstrap.min.js"></script>
-        <script src="js/global.js"></script>
-        
-        <script src="js/script.js"></script>
-        </body>
-    </html>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a href="index.html" id="i8rw"><img src="assets/logo.png" id="i2mivb" class="square" /></a>
+                <div id="navbarSupportedContent-2" class="collapse navbar-collapse">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a aria-current="page" href="index.html" title="Home" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="about-us.html" title="Who We Are" class="nav-link active">About Us</a></li>
+                        <li class="nav-item"><a href="zines.html" title="Our literature" class="nav-link">Literature</a></li>
+                        <li class="nav-item"><a href="cadres.html" title="Our Cadres" class="nav-link">Cadres</a></li>
+                    </ul>
+                    <div class="d-flex"><a href="schedule.html" id="izpqh" title="Schedule"><button class="btn btn-primary shadow">Schedule</button></a></div>
+                </div>
+            </div>
+        </nav>
+<!-- Hero: pine ground, cream panel -->
+    <div class="eyebrow">
+         <h1>Error</h1>
+            <p>This functionality has not yet been implemented in the website. If you contact us at our email or social media found below, we will respond to you as soon as possible.</p>
+        </div>
+<!-- FOOTER of the page -->
+    <footer class="footer">
+    <div class="footer__inner">
+    
+        <div class="footer__social">
+        <h2 class="footer__title">Follow Us!</h2>
+        <ul class="footer__icons">
+            <li><a href="mailto:info@northbayrevleft.ca" aria-label="Email us"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><rect x="6.5" y="8.5" width="11" height="7.5" rx="1.5"/><path d="M7 9.5l5 3.5 5-3.5"/></svg></a></li>
+            <li><a href="https://www.instagram.com/northbayrevleft" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61562839247344" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M16 7.5h-1.5a2 2 0 0 0-2 2V21M9.5 13h6"/></svg></a></li>
+        </ul>
+        </div>
+    
+        <section class="footer__col" aria-labelledby="f-about">
+        <h2 class="footer__head" id="f-about">About us</h2>
+        <ul class="footer__list">
+            <li><a href="about-us.html">Our cause</a></li>
+            <li><a href="zines.html">Literature</a></li>
+            <li><a href="schedule.html">Events/Meetings</a></li>
+        </ul>
+        </section>
+    
+        <section class="footer__col" aria-labelledby="f-involved">
+        <h2 class="footer__head" id="f-involved">Get involved</h2>
+        <ul class="footer__list">
+            <li><a href="suggest-event.html">Suggest an event</a></li>
+            <li><a href="action.html">How you can help</a></li>
+            <li><a href="https://github.com/northbayrevolutionaryleftists/northbayrevleft">Fork our website</a></li>
+        </ul>
+        </section>
+    
+        <section class="footer__col" aria-labelledby="f-resources">
+        <h2 class="footer__head" id="f-resources">Resources</h2>
+        <ul class="footer__list">
+            <li><a href="https://docs.google.com/spreadsheets/d/1U2yVf2mY9iIycOX9qMQdgSac_uxmHruxcpwyEVpzqWo/edit?usp=sharing">Community library</a></li>
+            <li><a href="404.html">Local Orgs</a></li>
+            <li><a href="404.html">Documents</a></li>
+        </ul>
+        </section>
+    
+    </div>
+    </footer>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.0.2/js/bootstrap.min.js"></script>
+            <script src="js/global.js"></script>
+
+            <script src="js/script.js"></script>
+    </body>
+</html>
