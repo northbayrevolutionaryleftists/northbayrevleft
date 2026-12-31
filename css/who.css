@@ -1,13 +1,14 @@
   .wrap {
-    max-width: 720px;
+    flex: 1;
+    max-width: 70%;
     margin: 0 auto;
-    padding: 24px 20px 60px;
+    padding: 24px 20px 24px;
     display: flex;
     flex-direction: column;
     gap: 16px;
   }
 
-.eyebrow { /* header thing below the navbar. for titling pages or giving context to a below list etc */
+.eyebrow { /* header thing below the navbar. for titling pages or giving context to a below list etc. used on the cadre page */
     position: relative;
     display: flex;
     flex-wrap: wrap;
@@ -22,41 +23,47 @@
 }
 
     .eyebrow h1 {
-        font-size: 34px;
         font-weight: 700;
         letter-spacing: 0.02em;
         margin: 0 0 5px;
     }
 
-  /* generic "field" = full saturated ground, padded, holding an inset panel */
-.field {
-    width: fit-content;
-    background: var(--pine);
-    border-radius: 12px;
-    padding: 40px;
+    .eyebrow p {
+        font-size: 1rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+    }
+
+  .eyebrow--rust { color: var(--rust); }
+  .eyebrow--pine {     
+    position: relative;
     display: flex;
+    flex-wrap: wrap;
     flex-direction: column;
-    align-items: center; /* still centers the panel horizontally within the field */
-}
- 
-  .field--pine     { background: var(--pine); }
-  .field--oxblood  { background: var(--bloodred-bg); }
-  .field--blue     { background: var(--blue); }
-  .field--charcoal {
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background: var(--cream-base);
+    border-style: solid;
+    border-color: var(--pine);
+    border-width: 1rem 2rem;}
+
+  .panel--charcoal {
     background: var(--charcoal);
     padding: 32px 40px;
     justify-content: space-between;
     align-items: center;
   }
  
-  /* inset panel sitting inside a field */
-.panel {
+/* inset panel sitting inside a field */
+.panel {  /* pine bordered panel (see cadres page), border color can be altered by adding style="background: var(--[insert color here]);" */
     position: relative;
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
     align-self: stretch;
-    width: min(760px, 50vw);
+    width: calc(100% - 2rem);
     text-align: center;
     background: var(--cream-base);
     border-style: solid;
@@ -65,36 +72,33 @@
     border-width: 1rem 2rem;
 }
 
-.panel2 {
-    background: var(--cream-base);
-    border-style: solid;
-    border-color: var(--blue);
-    border-width: 1rem 2rem;
-    border-radius: 48px;
-    padding: 60px 80px;
-    width: min(760px, 85vw);
-    text-align: center;
-}
+    @media (min-width: 48em) {
+        .panel {
+            width: 75vw;
+        }
+    }
+
+    @media (min-width: 80em) {
+        .panel {
+            width: 50vw;
+        }
+    }
 
     .panel h1 {
         font-size: 34px;
         font-weight: 700;
         letter-spacing: 0.02em;
-        margin: 0 0 28px;
+        margin: 18px 0 28px;
     }
 
     .panel p {
-        font-size: 22px;
-        margin: 0 0 18px;
+        font-size: 1.3rem;
+        margin: 0 18px 18px 18px;
         line-height: 1.4;
     }
 
-        .panel p:last-child {
-            margin-bottom: 0;
-        }
-
     .panel li {
-        font-size: 24px;
+        font-size: 1.3rem;
         letter-spacing: 0.02em;
         line-height: 125%;
     }
@@ -108,37 +112,77 @@
     font-size: 14px;
   }
 
-/* Footer — full-width box across bottom of page, three columns */
-.footer {
-    flex-shrink: 0; /* keep the footer's own height fixed regardless of hero size */
-    position: fixed;
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    background: var(--rust);
-    padding: 32px 40px;
-    display: flex;
-    justify-content: center;
+/* FOOTER AT BOTTOM OF PAGES */
+ .footer{
+  --card-head:#F29E07;     /* header strip */
+  --card-body:#fff;        /* link list background */
+  --card-ink:#1C1810;
+ 
+  display:block;
+  position:static;
+  flex:none;
+  background:var(--rust,#963C24);
+  color:var(--base,#FFFAE3);
+  padding:clamp(1.5rem,4vw,3rem) clamp(1rem,4vw,2.5rem);
 }
-
-    .footer span {
-        font-size: 20px;
-        color: var(--rust-text);
-    }
+ 
+/* the row: centred, wraps when it runs out of room */
+.footer__inner{
+  width:100%;
+  max-width:75rem;
+  margin:0 auto;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;      /* a lone card on the last row stays centred */
+  align-items:flex-start;
+  gap:1.5rem;
+}
+ 
+/* ---- social block ---- */
+.footer__social{flex:0 1 12rem;text-align:center}
+.footer__title{
+  margin:0 0 1rem;
+  font-size:clamp(1.75rem,4vw,2.25rem);
+  font-weight:300;
+  line-height:1.1;
+}
+.footer__icons{display:flex;justify-content:center;gap:.75rem;margin:0;padding:0;list-style:none}
+.footer__icons a{display:block;color:inherit;border-radius:.75rem}
+.footer__icons svg{
+  display:block;width:3rem;height:3rem;
+  fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;
+}
+ 
+/* ---- link cards ---- */
+.footer .footer__col{
+  padding:0;margin:0;           /* undo any site-wide `section{padding:...}` */
+  flex:1 1 15rem;              /* ideal 15rem; grows to the cap, shrinks on phones */
+  max-width:17rem;
+  min-width:0;                 /* lets long words shrink instead of overflowing */
+  background:var(--card-body);
+  color:var(--card-ink);
+}
+.footer__head{
+  margin:0;
+  padding:.75rem 1rem;
+  background:var(--card-head);
+  border-bottom:1px solid rgb(0 0 0 / .15);
+  font-size:.95rem;
+  font-weight:700;
+  letter-spacing:.02em;
+  text-align:left;             /* undo any site-wide {text-align:center} */
+  text-transform:uppercase;    /* write "About us" in HTML; screen readers read it normally */
+}
+.footer__list,.footer__list li{margin:0;padding:0;list-style:none}
+.footer__list a{display:block;padding:.6rem 1rem;color:inherit;text-decoration:none}
+.footer__list a:hover{background:var(--card-head);text-decoration:underline}
+ 
+/* keyboard focus, visible on both the rust and the white cards */
+.footer a:focus-visible{outline:3px solid currentColor;outline-offset:-3px}
+.footer__icons a:focus-visible{outline-offset:3px}
  
   .nav__brand { font-weight: 600; }
   .nav__links { display: flex; gap: 20px; }
- 
-  .eyebrow {
-    font-size: 12px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    font-weight: 600;
-    margin: 0 0 10px;
-  }
- 
-  .eyebrow--rust { color: var(--rust); }
-  .eyebrow--pine { color: var(--pine); }
  
   h1 {
     font-size: 32px;
@@ -160,7 +204,7 @@
   }
  
   .panel--card p { font-size: 15px; margin-bottom: 20px; }
- 
+
   .btn {
     background: var(--bloodred-bg);
     color: var(--bloodred-fg);
@@ -207,24 +251,5 @@
         gap: 24px;
         font-size: 16px;
     }
-
-    .panel {
-        padding: 40px 32px;
-        border-radius: 32px;
-    }
-
-        .panel h1 {
-            font-size: 26px;
-        }
-
-        .panel p {
-            font-size: 17px;
-        }
-
-    .footer2 {
-        flex-direction: column;
-        align-items: center;
-        gap: 12px;
-        text-align: center;
-    }
+    .footer__social{flex-basis:100%}
 }
